@@ -53,6 +53,7 @@
     "runjob": "https://runjob.eu/",
     "runloft": "https://runloft.dev/",
     "runson": "https://runs-on.com/",
+    "sengi": "https://sengi.run/",
     "starsling": "https://starsling.dev/",
     "tuist": "https://tuist.dev/",
     "ubicloud": "https://www.ubicloud.com/",
@@ -355,6 +356,28 @@
       "enabled": true,
       "notes": "instabox.sh. Ubuntu 24.04, 4 vCPU, 8 GiB, a fresh machine per job. $0.004 per vCPU-hour plus $0.00225 per GiB-hour, billed per second.",
       "pricing_source": "https://instabox.sh/pricing"
+    },
+    {
+      "provider": "sengi",
+      "name": "Sengi (Basic)",
+      "label": "sengi-basic-4-ubuntu-2404",
+      "arch": "x64",
+      "price_per_minute": 0.002,
+      "billing": {"increment_seconds": 60},
+      "enabled": true,
+      "notes": "sengi.run. Ubuntu 24.04, 4 vCPU, 16 GB, a fresh VM per job. Billed per minute, rounded up; boot and teardown are not billed.",
+      "pricing_source": "https://sengi.run/pricing"
+    },
+    {
+      "provider": "sengi",
+      "name": "Sengi (Premium)",
+      "label": "sengi-premium-4-ubuntu-2404",
+      "arch": "x64",
+      "price_per_minute": 0.006,
+      "billing": {"increment_seconds": 60},
+      "enabled": true,
+      "notes": "Sengi's faster tier on bare-metal servers with local NVMe, at three times the price of Basic. Ubuntu 24.04, 4 vCPU, 16 GB. Billed per minute, rounded up; boot and teardown are not billed.",
+      "pricing_source": "https://sengi.run/pricing"
     },
     {
       "provider": "starsling",
